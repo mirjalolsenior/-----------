@@ -1,7 +1,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+@layer utilities {
+  /* Removed invalid @custom-variant directive that was causing parsing error */
+}
 
 :root {
   /* Updated theme colors for Sherdor Mebel business system */
